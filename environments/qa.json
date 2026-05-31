@@ -1,0 +1,25 @@
+{
+  "env": "QA",
+  "description": "Quality Assurance Environment",
+  "baseUrl": "https://www.saucedemo.com",
+  "apiBaseUrl": "https://www.saucedemo.com",
+  "credentials": {
+    "admin": {
+      "username": "admin_qa",
+      "password": "qa_pass_123"
+    },
+    "user": {
+      "username": "user_qa",
+      "password": "qa_user_pass"
+    }
+  },
+  "timeouts": {
+    "implicitWait": 5000,
+    "explicitWait": 15000,
+    "pageLoadWait": 30000
+  },
+  "features": {
+    "enableLogging": true,
+    "enableScreenshots": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "env": "STAGING",
+  "description": "Staging Environment",
+  "baseUrl": "https://staging.example.com",
+  "apiBaseUrl": "https://api.staging.example.com",
+  "credentials": {
+    "admin": {
+      "username": "admin_staging",
+      "password": "staging_pass_123"
+    },
+    "user": {
+      "username": "user_staging",
+      "password": "staging_user_pass"
+    }
+  },
+  "timeouts": {
+    "implicitWait": 5000,
+    "explicitWait": 20000,
+    "pageLoadWait": 40000
+  },
+  "features": {
+    "enableLogging": true,
+    "enableScreenshots": true
+  }
+}

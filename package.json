@@ -1,0 +1,30 @@
+{
+  "name": "playwright-pom-framework",
+  "version": "1.0.0",
+  "description": "Enterprise-grade Playwright automation framework with Page Object Model",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:smoke": "npx playwright test --project=smoke",
+    "test:smoke:headed": "npx playwright test --project=smoke --headed",
+    "test:regression": "npx playwright test --project=regression",
+    "test:regression:headed": "npx playwright test --project=regression --headed",
+    "test:qa": "set ENV=QA&& npx playwright test --project=regression",
+    "report:html": "npx playwright show-report reports/html",
+    "report:extent": "npx playwright show-report reports/extent-report",
+    "lint": "npx eslint . --ext .ts",
+    "format": "npx prettier --write ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.14.0",
+    "dotenv": "^16.5.0",
+    "typescript": "^5.8.3",
+    "winston": "^3.17.0"
+  }
+}

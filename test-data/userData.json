@@ -1,0 +1,38 @@
+{
+  "adminUser": {
+    "firstName": "John",
+    "lastName": "Admin",
+    "email": "john.admin@example.com",
+    "phone": "+1234567890",
+    "role": "Administrator",
+    "permissions": ["read", "write", "delete", "manage_users"]
+  },
+  "regularUser": {
+    "firstName": "Jane",
+    "lastName": "User",
+    "email": "jane.user@example.com",
+    "phone": "+1987654321",
+    "role": "User",
+    "permissions": ["read", "write"]
+  },
+  "guestUser": {
+    "firstName": "Guest",
+    "lastName": "Visitor",
+    "email": "guest@example.com",
+    "role": "Guest",
+    "permissions": ["read"]
+  },
+  "address": {
+    "street": "123 Main Street",
+    "city": "New York",
+    "state": "NY",
+    "zipCode": "10001",
+    "country": "USA"
+  },
+  "paymentInfo": {
+    "cardType": "Visa",
+    "cardNumber": "4111111111111111",
+    "expiryDate": "12/28",
+    "cvv": "123"
+  }
+}

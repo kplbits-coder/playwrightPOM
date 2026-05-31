@@ -1,0 +1,25 @@
+{
+  "env": "PROD",
+  "description": "Production Environment",
+  "baseUrl": "https://www.example.com",
+  "apiBaseUrl": "https://api.example.com",
+  "credentials": {
+    "admin": {
+      "username": "",
+      "password": ""
+    },
+    "user": {
+      "username": "",
+      "password": ""
+    }
+  },
+  "timeouts": {
+    "implicitWait": 10000,
+    "explicitWait": 30000,
+    "pageLoadWait": 60000
+  },
+  "features": {
+    "enableLogging": false,
+    "enableScreenshots": false
+  }
+}

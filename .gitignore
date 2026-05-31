@@ -1,0 +1,17 @@
+node_modules/
+dist/
+reports/
+screenshots/
+logs/
+.env
+.env.local
+.env.*.local
+*.log
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+.DS_Store
+.vscode/
+.idea/
+*.tsbuildinfo

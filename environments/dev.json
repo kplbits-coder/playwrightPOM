@@ -1,0 +1,25 @@
+{
+  "env": "DEV",
+  "description": "Development Environment",
+  "baseUrl": "https://dev.example.com",
+  "apiBaseUrl": "https://api.dev.example.com",
+  "credentials": {
+    "admin": {
+      "username": "admin_dev",
+      "password": "dev_pass_123"
+    },
+    "user": {
+      "username": "user_dev",
+      "password": "dev_user_pass"
+    }
+  },
+  "timeouts": {
+    "implicitWait": 5000,
+    "explicitWait": 15000,
+    "pageLoadWait": 30000
+  },
+  "features": {
+    "enableLogging": true,
+    "enableScreenshots": true
+  }
+}
